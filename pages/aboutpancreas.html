@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../style.css">
+    <script defer src="../script.js"></script>
+</head>
+<body>
+   <div data-include="../components/header.html"></div>
+
+   <div class="page-wrapper">
+         
+        <div class="text-wrapper">
+            <a href="../index.html" class="back-button">back to home</a>
+            <h1>About your Pancreas</h1>
+            <p> this video will teach you about your pancreas and the role it plays in your body.</p>
+        </div>
+
+        <div class="video-module">
+            <video id="videoPlayer" controls>
+             <source src="../images/aboutpancreas_v002.mp4" type="video/mp4">
+             Your browser does not support the video tag.
+            </video>
+            <div id="segmentBar" class="segment-bar"></div>
+
+          <!-- Center Play Button -->
+         <div id="playOverlay" class="play-overlay">▶</div>
+  
+
+        <!-- Controls -->
+        <div class="controls">
+            <button id="autoplayBtn">Autoplay: OFF</button>
+            <button id="prevBtn">⬅</button>
+            <span id="chunkLabel">Loading...</span>
+            <button id="nextBtn">➡</button>
+            <button id="replayBtn">⟲</button>
+        </div>
+
+        <!-- Transcript -->
+        <div id="transcript" class="transcript"></div>
+        </div>
+    </div>
+
+
+
+</body>
+</html>
